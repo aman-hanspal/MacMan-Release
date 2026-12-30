@@ -6,6 +6,15 @@
     <description>Updates for MacMan</description>
     <language>en</language>
     <item>
+      <title>MacMan 0.5.4</title>
+      <pubDate>Wed, 30 Dec 2026 06:21:15 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>New: Quit &amp; Reopen. The ↻ button on &quot;Slowing your Mac&quot; closes an app and opens it again, useful when it&#x27;s misbehaving or using too much memory</li><li>If the app hangs, MacMan offers Force Quit &amp; Reopen (it asks first)</li></ul>]]></description>
+      <enclosure url="https://github.com/aman-hanspal/MacMan-Release/releases/download/v0.5.4/MacMan-0.5.4.dmg" type="application/octet-stream" sparkle:edSignature="hkKoak8YKzIcFNoCys3J7yCKVWYA5X9RL7XZ1ZnbZ0uLzIWBkvfTlQJzwCLmoZKxQB08caw1jcr1dBFx4fJOAQ==" length="4362706" />
+    </item>
+    <item>
       <title>MacMan 0.5.3</title>
       <pubDate>Wed, 30 Dec 2026 05:47:49 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
