@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>MacMan</title>
+    <link>https://mac-man.vercel.app/</link>
+    <description>Updates for MacMan</description>
+    <language>en</language>
+    <item>
+      <title>MacMan 0.5.2</title>
+      <pubDate>Wed, 30 Dec 2026 05:43:15 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Long lists of ports, ML processes and containers now show a &quot;Show N more&quot; link instead of hiding the rest</li><li>Automatic updates: MacMan checks once a day and asks before installing (Settings → Check for updates automatically)</li><li>Launch at login is on by default (you can turn it off in Settings)</li></ul>]]></description>
+      <enclosure url="https://github.com/aman-hanspal/MacMan-Release/releases/download/v0.5.2/MacMan-0.5.2.dmg" type="application/octet-stream" sparkle:edSignature="Ggni0pRbZJInyzZLJJXqxEJKlq8TPTOw06Svg7aranEGrj1N4ICUR8bbIG4T5QiICGpWQuOnanmQAW3QI5+/Dg==" length="4359427" />
+    </item>
+  </channel>
+</rss>
